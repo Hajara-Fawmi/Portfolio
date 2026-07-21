@@ -39,7 +39,7 @@ export default function Hero() {
 
             <div className="reveal mt-8 flex flex-wrap items-center gap-3">
               <a
-                href="/resume.pdf"
+                href="/Resume.pdf"
                 download
                 className="group inline-flex items-center gap-2 rounded-xl bg-gradient-to-r from-accent-500 to-accent-700 px-6 py-3 text-sm font-semibold text-white shadow-glow transition-transform hover:scale-[1.03] active:scale-95"
               >
