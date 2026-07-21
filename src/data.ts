@@ -37,7 +37,7 @@ export const profile = {
   email: 'hajara.fawmi@gmail.com',
   github: 'https://github.com/Hajara-Fawmi',
   githubHandle: 'Hajara-Fawmi',
-  linkedin: 'https://www.linkedin.com/in/hajara-fawmi',
+  linkedin: 'https://www.linkedin.com/in/hajara-fawmi-745ba42ba',
 };
 
 export const education: EducationItem[] = [
